@@ -1,0 +1,25 @@
+# Nim build outputs
+nimcache/
+bin/
+restdeck
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+
+# Local state & logs
+.restdeck/
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# Scratch
+ARCHITECTURE.md
+tmp/
