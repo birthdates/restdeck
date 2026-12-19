@@ -1,7 +1,8 @@
 # Nim build outputs
 nimcache/
 bin/
-restdeck
+/restdeck
+tests/test_core
 *.o
 *.a
 *.so
